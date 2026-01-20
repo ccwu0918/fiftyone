@@ -30,8 +30,8 @@
         "babel-plugin-relay": "^14.1.0",
         "prettier": "^2.7.1",
         "typescript": "^4.7.4",
-        "vite": "^3.2.8",
-        "vitest": "^0.34.6"
+        "vite": "^7.3.1",
+        "vitest": "^4.0.17"
     },
     "dependencies": {
         "@fiftyone/looker": "*",
